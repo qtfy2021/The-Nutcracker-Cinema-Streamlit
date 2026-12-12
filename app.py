@@ -84,7 +84,7 @@ CSS = """
 [data-testid^="stChatMessageAvatar"] {
     width: 30px; height: 30px; min-width: 30px;
     border-radius: 50% !important; overflow: hidden;
-    margin-left: 12px;
+    margin-left: 24px;
 }
 [data-testid="stChatMessageContent"] {
     flex: 0 1 auto; max-width: 85%;
