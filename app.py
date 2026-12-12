@@ -81,10 +81,10 @@ CSS = """
     padding: .3rem 0;
     gap: .55rem;
 }
-[data-testid^="stChatMessageAvatar"] {
+[data-testid="stChatMessageAvatar"] {
     width: 30px; height: 30px; min-width: 30px;
     border-radius: 50% !important; overflow: hidden;
-    margin-left: 24px;
+    margin-left: 24px !important;
 }
 [data-testid="stChatMessageContent"] {
     flex: 0 1 auto; max-width: 85%;
