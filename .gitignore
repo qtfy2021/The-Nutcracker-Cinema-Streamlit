@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.pyo
+chat_storage.db
+.streamlit/secrets.toml
+*.log
