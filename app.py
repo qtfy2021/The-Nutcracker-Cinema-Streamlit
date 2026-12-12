@@ -84,6 +84,7 @@ CSS = """
 [data-testid^="stChatMessageAvatar"] {
     width: 30px; height: 30px; min-width: 30px;
     border-radius: 50% !important; overflow: hidden;
+    margin-left: 12px;
 }
 [data-testid="stChatMessageContent"] {
     flex: 0 1 auto; max-width: 85%;
@@ -115,7 +116,10 @@ def get_cinema_html():
     """Read the ORIGINAL HTML file content - preserving all styles, fonts, images, animations."""
     mobile = st.session_state.get("is_mobile", False)
     html_file = "nutcracker-cinema-mobile.html" if mobile else "nutcracker-cinema-desktop.html"
-    return (HTML_DIR / html_file).read_text(encoding="utf-8")
+    content = (HTML_DIR / html_file).read_text(encoding="utf-8")
+    content = content.replace('href="nutcracker-storybook.html"', 'href="#story"')
+    content = content.replace('href="nutcracker-storybook.html#m"', 'href="#story"')
+    return content
 
 
 with st.sidebar:
